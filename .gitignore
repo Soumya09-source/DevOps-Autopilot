@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+storage/api_sessions/
+storage/github_repositories/
+storage/checkpoints.sqlite*
+storage/remediations/
+.api-deps/
+frontend/.npm-cache/
+frontend/tsconfig.tsbuildinfo
+# Local investigation history
+storage/history.json
+
+# Environment and secrets
+.env*
+!.env.example

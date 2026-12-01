@@ -1,0 +1,6 @@
+[
+ {"id":"dependency","category":"dependency","root_cause":"A required package or module could not be resolved or installed.","log":"ERROR: Could not find a version that satisfies the requirement imaginary-lib==9.9.9\nERROR: No matching distribution found for imaginary-lib==9.9.9"},
+ {"id":"yaml","category":"yaml/configuration","root_cause":"Workflow YAML is syntactically invalid.","log":"Invalid workflow file: ci.yml#L12\nYou have an error in your yaml syntax on line 12: mapping values are not allowed here","workflow":"name: CI\njobs:\n  test:\n    steps:\n     - run: echo ok\n      - run: pytest"},
+ {"id":"build","category":"build error","root_cause":"A build or compilation step failed; inspect the first compiler/build error.","log":"File src/app.py line 8\nSyntaxError: invalid syntax\nProcess completed with exit code 1"},
+ {"id":"test","category":"test failure","root_cause":"A test assertion or test command failed.","log":"FAILED tests/test_math.py::test_total - AssertionError: assert 7 == 8\n1 failed, 4 passed"}
+]

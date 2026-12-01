@@ -1,0 +1,10 @@
+PyYAML>=6.0
+pytest>=8.0
+langgraph>=0.2
+google-genai>=1.0
+python-dotenv>=1.0
+tomli>=2.0; python_version < "3.11"
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+langgraph-checkpoint-sqlite>=2.0
